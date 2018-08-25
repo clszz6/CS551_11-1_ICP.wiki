@@ -1,4 +1,4 @@
-CS551 ICP 1
+# # CS551 ICP 1
 
 # Github Desktop: 
 Desktop version of git to help users easily manage their repositories. I mainly use it to push specific lines of code in a file if there are other lines I do not want. Helps users ease into using git.
